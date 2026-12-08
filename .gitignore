@@ -1,0 +1,6 @@
+cat > .gitignore << 'EOF'
+*.class
+*.log
+.vscode/
+.DS_Store
+EOF
